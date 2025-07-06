@@ -1,0 +1,181 @@
+# ==============================================================================
+# General Git Ignore Rules
+# ==============================================================================
+# Ignore everything initially, then uncomment what to track
+# *
+# !.gitignore
+# !README.md
+# !package.json
+# !yarn.lock
+# !pnpm-lock.yaml
+# !package-lock.json
+# !SwiftProject/.gitignore # if you have a nested gitignore
+# !ReactProject/.gitignore # if you have a nested gitignore
+
+# Byte-compiled / optimized / preference files
+*.pyc
+__pycache__/
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Editor/IDE directories
+.idea/
+.vscode/
+*.swp
+*~
+.project
+.classpath
+.settings/
+.replit
+
+# ==============================================================================
+# React.js Specific Ignores
+# ==============================================================================
+
+# Dependency directories
+node_modules/
+jspm_packages/
+
+# Production build files
+build/
+dist/
+out/
+.next/
+*.local
+
+# Server-side files (if you're using something like Node.js with Express)
+# Keep if you are using Node.js for a backend with React
+# server.js
+# app.js
+
+# Logging files
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+*.env.local
+
+# Testing output
+coverage/
+*.test.js
+*.spec.js
+
+# Babel temporary files
+.babelrc
+.babelrc.js
+jest.config.js
+karma.conf.js
+tsconfig.json
+*.tsbuildinfo # TypeScript build info files
+
+# Linting and formatting output
+.eslintcache
+.stylelintcache
+
+# Vite specific
+.vite/
+
+# Webpack specific
+webpack-stats.json
+
+# ==============================================================================
+# Swift (iOS/macOS) Specific Ignores
+# ==============================================================================
+
+# Xcode generated files
+# Build products
+build/
+DerivedData/
+*.ipa
+*.xcarchive
+
+# Archives
+xcuserdata/
+xcuserdata/
+
+# Index files
+.xcode.project.userprefs
+
+# Swift Package Manager
+# If you are NOT using Swift Package Manager for dependencies, you might not need this.
+# If you are, then .git directory inside the SPM folder should be ignored too.
+# .build/
+# Packages/ # This is where SPM can clone packages, potentially large and mutable
+
+# CocoaPods generated files
+# If you are using CocoaPods, uncomment the following:
+# Pods/
+# Podfile.lock
+# .cocoapods.binary/
+
+# Carthage generated files
+# If you are using Carthage, uncomment the following:
+# Carthage/
+
+# External dependency managers
+vendor/ # Sometimes used for third-party libraries manually managed
+
+# Scheme files (can contain user-specific build settings)
+*.xcscheme
+
+# Debugging files
+*.dSYM
+
+# Test output and artifacts
+*.xctestrun
+xcresult/
+
+# Swift Package Manager cache (optional, but good for large projects)
+# .swiftpm/ # Uncomment if you want to ignore SPM cache
+
+# macOS specific for Swift projects
+# .LSOverride
+
+# ==============================================================================
+# Example of a Monorepo Structure
+# ==============================================================================
+# If your React project is in a folder like `frontend` or `client`
+# and your Swift project is in a folder like `backend` or `ios`
+# You might adjust paths. For example, if your React is in 'frontend':
+# frontend/node_modules/
+# frontend/build/
+# frontend/.next/
+# frontend/.env.local
+
+# And if your Swift project is in 'ios':
+# ios/build/
+# ios/DerivedData/
+# ios/Pods/
+# ios/Carthage/
+
+# Adjust these based on your actual project directory structure.
+# The current .gitignore is written assuming these projects are at the root
+# or that their artifacts are not nested in a way that conflicts with root ignores.
+# If you have a specific monorepo structure, consider using nested .gitignore files
+# or adjusting paths here.
+
+# Example for a specific structure:
+# If React is in 'client' and Swift is in 'server/ios':
+# client/node_modules/
+# client/build/
+# server/ios/build/
+# server/ios/DerivedData/
+
+
+.DS_Store
+**/.DS_Store
